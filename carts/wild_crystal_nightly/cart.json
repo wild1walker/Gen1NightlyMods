@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "wild_crystal_nightly",
+  "title": "Wild Crystal Nightly",
+  "version": "0.32.29",
+  "author": "wild1walker",
+  "repo": "wild1walker/Gen1NightlyMods",
+  "summary": "The suite on Crystal, with the test bench. For testing, not for a playthrough you care about.",
+  "shell": "#24467a",
+  "base": "crystal",
+  "engine": ">=0.1.37 <2.0.0",
+  "seal": "sealed",
+  "mods": [
+    {
+      "id": "gen1_wild_qol_nightly",
+      "source": "github",
+      "repo": "wild1walker/Gen1NightlyMods",
+      "version": "0.32.29",
+      "sha256": "1b40ff2d8d78e583445ca0ffdac3e974ff07362fa9a8904459f6e0635cdae41a"
+    },
+    {
+      "id": "gen1_wild_ui_nightly",
+      "source": "github",
+      "repo": "wild1walker/Gen1NightlyMods",
+      "version": "0.32.29",
+      "sha256": "2eaa4ba434782b8985ef9c2a488e996294b3cf724d02e94b5d54a1699452dd7e"
+    },
+    {
+      "id": "gen1_bench_nightly",
+      "source": "github",
+      "repo": "wild1walker/Gen1NightlyMods",
+      "version": "0.32.29",
+      "sha256": "b8fa74cce5a480916cc76397da403f2ef3f356b8c22c4f15721807613a5dc673"
+    }
+  ],
+  "load_order": [
+    "gen1_wild_qol_nightly",
+    "gen1_wild_ui_nightly",
+    "gen1_bench_nightly"
+  ]
+}
